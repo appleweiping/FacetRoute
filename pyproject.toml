@@ -23,7 +23,7 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-async = ["httpx>=0.28.1,<0.29"]
+async = ["httpx>=0.28.1,<0.30"]
 dev = [
   "bandit>=1.7",
   "build>=1.2",
@@ -31,7 +31,7 @@ dev = [
   "pytest>=8.3",
   "pytest-cov>=5.0",
   "ruff>=0.8",
-  "httpx>=0.28.1,<0.29",
+  "httpx>=0.28.1,<0.30",
   "setuptools>=69",
   "wheel",
 ]
